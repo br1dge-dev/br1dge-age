@@ -8,7 +8,7 @@ Static website that displays br1dge's L1 blockchain age (time since first Ethere
 **Deployment:** GitHub Pages (via GitHub Actions)
 
 ## Tech Stack
-- **Build:** Vite 5.x
+- **Build:** Vite 8.x (Node 24 in CI)
 - **Language:** Vanilla JavaScript (ES Modules)
 - **Styling:** Pure CSS with animations
 - **API:** Etherscan V2 API
